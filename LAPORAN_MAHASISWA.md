@@ -2,7 +2,7 @@
 Nama:Helmi Rizki Pauzi
 NPM:12523010
 Kelas:A
-URL GitHub: Belum tersedia
+URL GitHub: https://github.com/herzyyy/wst13-product-manager.git
 
 ## 1. Pemeriksaan lingkungan
 Saya memeriksa layanan dengan `docker compose ps`. Container aplikasi berjalan dan container database berstatus healthy. Saya membuka aplikasi melalui http://localhost:3000.
